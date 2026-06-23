@@ -1,0 +1,14 @@
+{
+  "name": "dominica-rideshare",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "backend"
+  ],
+  "scripts": {
+    "dev:rider": "npm run start --workspace=apps/rider",
+    "dev:driver": "npm run start --workspace=apps/driver",
+    "dev:backend": "npm run dev --workspace=backend"
+  }
+}
