@@ -46,3 +46,18 @@ export interface RiderProfile {
   name: string;
   phone: string;
 }
+
+export interface VehicleTier {
+  id: 'economy' | 'comfort' | 'xl';
+  label: string;
+  description: string;
+  multiplier: number;
+  capacity: number;
+}
+
+export interface DriverLocationUpdate {
+  driverId: string;
+  location: GeoPoint;
+  isOnline: boolean;
+}
+

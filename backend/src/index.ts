@@ -1,5 +1,7 @@
 import cors from "cors";
 import express from "express";
+import { authRouter } from "./routes/auth";
+import { driversRouter } from "./routes/drivers";
 import { ridesRouter } from "./routes/rides";
 import { paymentsRouter } from "./routes/payments";
 
@@ -8,6 +10,8 @@ app.use(cors());
 app.use(express.json());
 
 app.get("/health", (_req, res) => res.json({ ok: true }));
+app.use("/auth", authRouter);
+app.use("/drivers", driversRouter);
 app.use("/rides", ridesRouter);
 app.use("/payments", paymentsRouter);
 
